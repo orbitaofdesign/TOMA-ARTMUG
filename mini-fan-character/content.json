@@ -1,12 +1,36 @@
 {
  "v": 1,
- "rev": 1794082631170,
+ "rev": 1798210122580,
  "texts": {
   "form.6": "원하시는 마감 날짜&nbsp; :"
  },
  "links": {},
  "pf": {
   "sample": [
+   {
+    "src": "portfolio/mini-fan-character/sample/20261225-234526-1w9m.webp",
+    "orig": "portfolio/mini-fan-character/sample/20261225-234526-1w9m_orig.jpg",
+    "w": 1600,
+    "h": 615
+   },
+   {
+    "src": "portfolio/mini-fan-character/sample/20261225-234634-4lqw.webp",
+    "orig": "portfolio/mini-fan-character/sample/20261225-234634-4lqw_orig.jpg",
+    "w": 1600,
+    "h": 710
+   },
+   {
+    "src": "portfolio/mini-fan-character/sample/20261225-234729-5ko6.webp",
+    "orig": "portfolio/mini-fan-character/sample/20261225-234729-5ko6_orig.jpg",
+    "w": 1600,
+    "h": 497
+   },
+   {
+    "src": "portfolio/mini-fan-character/sample/20261225-234625-32xe.webp",
+    "orig": "portfolio/mini-fan-character/sample/20261225-234625-32xe_orig.jpg",
+    "w": 1600,
+    "h": 462
+   },
    {
     "src": "https://artmugfile5.cafe24.com/image/up_img/detail/5/goods_59430/17930608230_Re.jpg",
     "orig": "https://artmugfile5.cafe24.com/image/up_img/detail/5/goods_59430/17930608230_Re.jpg",
